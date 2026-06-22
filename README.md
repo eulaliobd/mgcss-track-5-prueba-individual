@@ -45,3 +45,4 @@ El proyecto está dockerizado y publicado en Docker Hub. Para desplegar el siste
    ```bash
    docker-compose up -d
 
+Prueba modificación proyecto individual

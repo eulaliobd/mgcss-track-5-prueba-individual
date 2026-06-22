@@ -25,4 +25,4 @@ jobs:
     - name: Build and analyze
       env:
         SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
-      run: mvn clean verify sonar:sonar -Dsonar.projectKey=eulaliobd_mgcss-track-5 -Dsonar.organization=eulaliobd -Dsonar.host.url=https://sonarcloud.io
+      run: mvn clean verify sonar:sonar -Dsonar.projectKey=eulaliobd_mgcss-track-5-prueba-individual -Dsonar.organization=eulaliobd -Dsonar.host.url=https://sonarcloud.io
